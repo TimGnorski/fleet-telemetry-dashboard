@@ -2,7 +2,7 @@
 
 A real-time fleet health monitoring dashboard, built as a proof-of-concept in the spirit of operational telemetry products like Komatsu MineCare. It simulates a fleet of mining machines streaming live sensor data, charts that data as it arrives, and runs a statistical anomaly detector that scores each machine's health and surfaces alerts.
 
-> Built as a focused demonstration: a real-time, sensor-driven system surfaced through a modern React frontend.
+> **Why I built this:** I put this together on my own before starting my internship at Komatsu, to get a better holistic understanding of the kind of work I'd be doing: live machine data, health monitoring, and the web apps around them. It's a personal learning project, not Komatsu software. All of the fleet data is simulated, and it contains no Komatsu code or data.
 
 ## Stack
 
